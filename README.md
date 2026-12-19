@@ -19,6 +19,14 @@ Open dictionary packs for the TadDict app, built from the sources below. The app
 | Pháp-Việt (Wiktionary) (`wikt-fr-vi`) | fr → vi, 49,577 entries | CC BY-SA 4.0 and GFDL (Wiktionary text) |
 | German-English (Wiktionary) (`wikt-de-en`) | de → en, 108,364 entries | CC BY-SA 4.0 and GFDL (Wiktionary text) |
 | Spanish-English (Wiktionary) (`wikt-es-en`) | es → en, 169,120 entries | CC BY-SA 4.0 and GFDL (Wiktionary text) |
+| English example sentences (Tatoeba) (`tatoeba-en`) | en example sentences, 183,738 sentences | CC BY 2.0 FR |
+| Câu ví dụ tiếng Việt (Tatoeba) (`tatoeba-vi`) | vi example sentences, 17,370 sentences | CC BY 2.0 FR |
+| Chinese example sentences (Tatoeba) (`tatoeba-zh`) | zh example sentences, 40,325 sentences | CC BY 2.0 FR |
+| Korean example sentences (Tatoeba) (`tatoeba-ko`) | ko example sentences, 9,638 sentences | CC BY 2.0 FR |
+| French example sentences (Tatoeba) (`tatoeba-fr`) | fr example sentences, 110,756 sentences | CC BY 2.0 FR |
+| German example sentences (Tatoeba) (`tatoeba-de`) | de example sentences, 108,647 sentences | CC BY 2.0 FR |
+| Spanish example sentences (Tatoeba) (`tatoeba-es`) | es example sentences, 87,811 sentences | CC BY 2.0 FR |
+| English word frequency (Google Books Ngram) (`gbooks-freq-en`) | en word frequency, 76,769 words | CC BY 3.0 |
 
 ## Attribution
 
@@ -51,3 +59,19 @@ Open dictionary packs for the TadDict app, built from the sources below. The app
 **German-English (Wiktionary)** (https://en.wiktionary.org ; https://kaikki.org): From English Wiktionary (https://en.wiktionary.org), by its contributors, under CC BY-SA 4.0 and the GNU FDL; see the page history of each entry for authors. Extracted with wiktextract by Tatu Ylonen (https://kaikki.org).
 
 **Spanish-English (Wiktionary)** (https://en.wiktionary.org ; https://kaikki.org): From English Wiktionary (https://en.wiktionary.org), by its contributors, under CC BY-SA 4.0 and the GNU FDL; see the page history of each entry for authors. Extracted with wiktextract by Tatu Ylonen (https://kaikki.org).
+
+**English example sentences (Tatoeba)** (https://tatoeba.org): Sentences and translations from Tatoeba (https://tatoeba.org) under CC BY 2.0 FR (https://creativecommons.org/licenses/by/2.0/fr/); some are also CC0 1.0. Each sentence and translation keeps its Tatoeba number, shown with it and linked to https://tatoeba.org/sentences/show/<number>, where its contributors are listed. Many English and Japanese sentences come from the Tanaka Corpus (public domain).
+
+**Câu ví dụ tiếng Việt (Tatoeba)** (https://tatoeba.org): Sentences and translations from Tatoeba (https://tatoeba.org) under CC BY 2.0 FR (https://creativecommons.org/licenses/by/2.0/fr/); some are also CC0 1.0. Each sentence and translation keeps its Tatoeba number, shown with it and linked to https://tatoeba.org/sentences/show/<number>, where its contributors are listed. Many English and Japanese sentences come from the Tanaka Corpus (public domain).
+
+**Chinese example sentences (Tatoeba)** (https://tatoeba.org): Sentences and translations from Tatoeba (https://tatoeba.org) under CC BY 2.0 FR (https://creativecommons.org/licenses/by/2.0/fr/); some are also CC0 1.0. Each sentence and translation keeps its Tatoeba number, shown with it and linked to https://tatoeba.org/sentences/show/<number>, where its contributors are listed. Many English and Japanese sentences come from the Tanaka Corpus (public domain).
+
+**Korean example sentences (Tatoeba)** (https://tatoeba.org): Sentences and translations from Tatoeba (https://tatoeba.org) under CC BY 2.0 FR (https://creativecommons.org/licenses/by/2.0/fr/); some are also CC0 1.0. Each sentence and translation keeps its Tatoeba number, shown with it and linked to https://tatoeba.org/sentences/show/<number>, where its contributors are listed. Many English and Japanese sentences come from the Tanaka Corpus (public domain).
+
+**French example sentences (Tatoeba)** (https://tatoeba.org): Sentences and translations from Tatoeba (https://tatoeba.org) under CC BY 2.0 FR (https://creativecommons.org/licenses/by/2.0/fr/); some are also CC0 1.0. Each sentence and translation keeps its Tatoeba number, shown with it and linked to https://tatoeba.org/sentences/show/<number>, where its contributors are listed. Many English and Japanese sentences come from the Tanaka Corpus (public domain).
+
+**German example sentences (Tatoeba)** (https://tatoeba.org): Sentences and translations from Tatoeba (https://tatoeba.org) under CC BY 2.0 FR (https://creativecommons.org/licenses/by/2.0/fr/); some are also CC0 1.0. Each sentence and translation keeps its Tatoeba number, shown with it and linked to https://tatoeba.org/sentences/show/<number>, where its contributors are listed. Many English and Japanese sentences come from the Tanaka Corpus (public domain).
+
+**Spanish example sentences (Tatoeba)** (https://tatoeba.org): Sentences and translations from Tatoeba (https://tatoeba.org) under CC BY 2.0 FR (https://creativecommons.org/licenses/by/2.0/fr/); some are also CC0 1.0. Each sentence and translation keeps its Tatoeba number, shown with it and linked to https://tatoeba.org/sentences/show/<number>, where its contributors are listed. Many English and Japanese sentences come from the Tanaka Corpus (public domain).
+
+**English word frequency (Google Books Ngram)** (https://github.com/hackerb9/gwordlist): Word counts from the Google Books Ngram corpus, version 3 (20200217, English), by Google (https://books.google.com/ngrams), licensed under CC BY 3.0 Unported (https://creativecommons.org/licenses/by/3.0/). Word list frequency-alpha-wn.txt of gwordlist by hackerb9 (https://github.com/hackerb9/gwordlist), data released under CC BY 3.0: the 1-grams kept when they are WordNet headwords (Princeton WordNet), case merged. TadDict keeps the rank of each word only.
